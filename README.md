@@ -23,3 +23,4 @@
 | 6장 앙상블 학습과 랜덤 포레스트 | [06_ensemble_learning_and_random_forests_kr.ipynb](ch06/06_ensemble_learning_and_random_forests_kr.ipynb) | 작성 예정 |
 | 7장 차원 축소 | [07_dimensionality_reduction_kr.ipynb](ch07/07_dimensionality_reduction_kr.ipynb) | 작성 예정 |
 | 8장 비지도 학습 | [08_unsupervised_learning_kr.ipynb](ch08/08_unsupervised_learning_kr.ipynb) | 작성 예정 |
+| 9장 인공 신경망 소개 | [09_artificial_neural_networks_kr.ipynb](ch09/09_artificial_neural_networks_kr.ipynb) | 작성 예정 |
