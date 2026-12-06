@@ -24,3 +24,4 @@
 | 7장 차원 축소 | [07_dimensionality_reduction_kr.ipynb](ch07/07_dimensionality_reduction_kr.ipynb) | 작성 예정 |
 | 8장 비지도 학습 | [08_unsupervised_learning_kr.ipynb](ch08/08_unsupervised_learning_kr.ipynb) | 작성 예정 |
 | 9장 인공 신경망 소개 | [09_artificial_neural_networks_kr.ipynb](ch09/09_artificial_neural_networks_kr.ipynb) | 작성 예정 |
+| 10장 파이토치로 신경망 구축하기 | [10_neural_nets_with_pytorch_kr.ipynb](ch10/10_neural_nets_with_pytorch_kr.ipynb) | 작성 예정 |
